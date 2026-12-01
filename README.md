@@ -71,7 +71,7 @@
 |Название курса|Сертификат|
 |--------------------|------|
 |Программирование на Python|[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/stepik-certificate-67-7b14030.pdf)|
-|Стажировка BI-аналитика ASPEX| [Сертификат](https://github.com/Nadezhda2024/-_Aspex/blob/main/IMG_20260327_132650_283.jpg)|
+|Стажировка BI-аналитика ASPEX| [Сертификат](https://github.com/Nadezhda2024/BI-analyst_internship_at_Aspex/blob/main/IMG_20260327_132650_283.jpg)|
 |Fastboard Российская BI-платформа|[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/%D0%9F%D0%B0%D0%BD%D1%8C%D0%BA%D0%BE%20%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0%20Fastbord.pdf)|
 |Профессия BI-аналитик|[Сертификат](https://github.com/Nadezhda2024/Certificate-of-the-BI-analyst-profession/tree/main)|
 |Power BI|[Сертификат](https://github.com/Nadezhda2024/Certificate_Power_BI)|
