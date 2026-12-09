@@ -41,9 +41,9 @@
 #### 📫Как связаться со мной: [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white)](https://t.me/Dr_Panko)
 
 ### Мои достижения
-👥 Участие в Хакатоне от Т-Банка "Инвест. Премаркет" (ноябрь 2026)(__[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/certificates/%D0%A2-%D0%B1%D0%B0%D0%BD%D0%BA.pdf)__)
-👥 Участие в Хакатоне от Островка в треке О!дин запрос (октябрь 2026) (__[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/certificates/%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BE%D0%BA.pdf)__)
-🎓 Стажировка в компании Aspex 4 недели (март 2026) в роли BI-аналитика (__[Сертификат](https://github.com/Nadezhda2024/-_Aspex/blob/main/IMG_20260327_132650_283.jpg)__)
+👥 Участие в Хакатоне от Т-Банка "Инвест. Премаркет" (ноябрь 2026)(__[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/certificates/%D0%A2-%D0%B1%D0%B0%D0%BD%D0%BA.pdf)__)\
+👥 Участие в Хакатоне от Островка в треке О!дин запрос (октябрь 2026) (__[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/certificates/%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BE%D0%BA.pdf)__)\
+🎓 Стажировка в компании Aspex 4 недели (март 2026) в роли BI-аналитика (__[Сертификат](https://github.com/Nadezhda2024/-_Aspex/blob/main/IMG_20260327_132650_283.jpg)__)\
 🏅 Решение призового кейса: Заняла **3 место** в конкурсе Fastboard (ноябрь 2025) от компании разработчика Win Solutions (__[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/%D0%9F%D0%B0%D0%BD%D1%8C%D0%BA%D0%BE%20%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0.pdf)__)
   
 - 📊 Занимаюсь аналитикой данных 📈
@@ -67,7 +67,7 @@
 |--------------------|------|
 |Программирование на Python|[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/stepik-certificate-67-7b14030.pdf)|
 |Стажировка BI-аналитика ASPEX| [Сертификат](https://github.com/Nadezhda2024/BI-analyst_internship_at_Aspex/blob/main/IMG_20260327_132650_283.jpg)|
-|Fastboard Российская BI-платформа|[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/%D0%9F%D0%B0%D0%BD%D1%8C%D0%BA%D0%BE%20%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0.pdf)|
+|Fastboard Российская BI-платформа|[Сертификат](https://github.com/Nadezhda2024/participation-in-the-competition-Fastboard/blob/main/%D0%9F%D0%B0%D0%BD%D1%8C%D0%BA%D0%BE%20%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0%20Fastbord_page-0001.jpg)|
 |Профессия BI-аналитик|[Сертификат](https://github.com/Nadezhda2024/Certificate-of-the-BI-analyst-profession/tree/main)|
 |Power BI|[Сертификат](https://github.com/Nadezhda2024/Certificate_Power_BI)|
 |Power BI Advanced|[Сертификат](https://github.com/Nadezhda2024/Certificate-Power-BI-Advanced)|
