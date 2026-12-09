@@ -42,10 +42,10 @@
 
 ### Мои достижения
 
-- Участие в хакатоне Т-Банка «Инвест. Премаркет» (ноябрь 2026)
-- Участие в хакатоне Островка в треке «О!дин запрос» (октябрь 2026)
-- Стажировка в компании ASPEX 4 недели (март 2026) в роли BI-аналитика
-- 3-е призовое место в конкурсе Fastboard от компании Win Solutions (ноябрь 2025)
+- Участие в хакатоне Т-Банка [«Инвест. Премаркет»](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/certificate-%D0%98%D0%BD%D0%B2%D0%B5%D1%81%D1%82-%D0%9F%D1%80%D0%B5%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82.png) (ноябрь 2026)
+- Участие в хакатоне Островка в треке [«О!дин запрос»](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/certificate_individual.png) (октябрь 2026)
+- Стажировка в компании [ASPEX](https://github.com/Nadezhda2024/BI-analyst_internship_at_Aspex/blob/main/IMG_20260327_132650_283.jpg) 4 недели (март 2026) в роли BI-аналитика
+- [3-е призовое место](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/%D0%9F%D0%B0%D0%BD%D1%8C%D0%BA%D0%BE%20%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0%20Fastbord.pdf) в конкурсе Fastboard от компании Win Solutions (ноябрь 2025)
 
 ### Мои проекты
 
