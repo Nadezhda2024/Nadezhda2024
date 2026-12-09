@@ -41,25 +41,45 @@
 #### 📫Как связаться со мной: [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white)](https://t.me/Dr_Panko)
 
 ### Мои достижения
-👥 Участие в Хакатоне от Т-Банка "Инвест. Премаркет" (ноябрь 2026)(__[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/certificates/%D0%A2-%D0%B1%D0%B0%D0%BD%D0%BA.pdf)__)\
-👥 Участие в Хакатоне от Островка в треке О!дин запрос (октябрь 2026) (__[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/certificates/%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BE%D0%BA.pdf)__)\
-🎓 Стажировка в компании Aspex 4 недели (март 2026) в роли BI-аналитика (__[Сертификат](https://github.com/Nadezhda2024/-_Aspex/blob/main/IMG_20260327_132650_283.jpg)__)\
-🏅 Решение призового кейса: Заняла **3 место** в конкурсе Fastboard (ноябрь 2025) от компании разработчика Win Solutions (__[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/%D0%9F%D0%B0%D0%BD%D1%8C%D0%BA%D0%BE%20%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0.pdf)__)
-  
-- 📊 Занимаюсь аналитикой данных 📈
-- 🙌 Готова к сотрудничеству 🤝
-- 👇 Мои проекты 👇:
-  
- |Название проекта| Описание проекта| Стек|
-|----------------|-----------------|-----|
-|new-bi-project (__[ссылка на проект](https://github.com/Nadezhda2024/new-bi-project)__)|Полноценное DWH и аналитика юнит-экономики селлера Wildberries на PostgreSQL 18.4: слои staging, core и mart с автоматическим ETL-пайплайном на Python.|PostgreSQL 18.4, Python, SCD Type 2, JSONB, модульные CTE, оконные функции, GROUPING SETS|
-|fns-tax-debt-analytics-2020-2022 (__[ссылка на проект](https://github.com/Nadezhda2024/fns-tax-debt-analytics-2020-2022)__)|Анализ налоговой задолженности физических лиц по данным ФНС за 2020–2022 годы с построением интерактивных BI-дашбордов.|Python, Pandas, Jupyter, Power BI|
-|tg-analyst-userbot (__[ссылка на проект](https://github.com/Nadezhda2024/tg-analyst-userbot/tree/main)__)|Асинхронный Telegram userbot для подготовки краевых отчётов и автоматизации аналитических задач.|Python, Telethon, Asyncio|
-|travel-agent-analytics  (__[ссылка на проект](https://github.com/Nadezhda2024/travel-agent-analytics)__)| Проектирование архитектуры и API-контрактов для travel-агента с аналитикой пользовательского поведения.|Python, REST API, PostgreSQL|
-|Стажировка BI-аналитик в ASPEX (__[ссылка на проект](https://github.com/Nadezhda2024/-_Aspex)__) | В составе кросс-функциональной команды собрала и анализировала данные, разработала BI-решения для бизнеса.|Power BI, Excel, SQL|
-|Конкурс (__[ссылка на проект](https://github.com/Nadezhda2024/participation-in-the-competition-Fastboard)__) | Задание конкурса: проанализировать продажи интернет-магазина, построить дашборд в Fastboard и подготовить выводы.|Fastboard, Excel, BI|
-|Дашборд анализа продаж для маркетплейса Wildberries (__[ссылка на проект](https://github.com/Nadezhda2024/wb-finance-dashboard)__)|Разработала интерактивный дашборд анализа продаж и финансовых показателей маркетплейса Wildberries.|Power BI, Excel|
 
+- Участие в хакатоне Т-Банка «Инвест. Премаркет» (ноябрь 2026)
+- Участие в хакатоне Островка в треке «О!дин запрос» (октябрь 2026)
+- Стажировка в компании ASPEX 4 недели (март 2026) в роли BI-аналитика
+- 3-е призовое место в конкурсе Fastboard от компании Win Solutions (ноябрь 2025)
+
+### Мои проекты
+
+#### Пет-проекты и аналитические решения
+
+- **[new-bi-project](https://github.com/Nadezhda2024/new-bi-project)** — построено хранилище данных и аналитика юнит-экономики продавца Wildberries на PostgreSQL 18.4: слои staging, core и mart. Настроено автоматическое обновление данных на Python с поддержкой изменений истории данных и аналитическими расчетами.  
+  **Стек:** PostgreSQL 18.4, Python, SCD Type 2, JSONB, модульные CTE, оконные функции, GROUPING SETS.
+
+- **[Дашборд анализа продаж для маркетплейса Wildberries](https://github.com/Nadezhda2024/wb-finance-dashboard)** — разработан интерактивный дашборд для анализа продаж и финансовых показателей продавца Wildberries.  
+  **Стек:** Power BI, DAX, PostgreSQL, WB API, Google Sheets API.
+
+- **[fns-tax-debt-analytics-2020-2022](https://github.com/Nadezhda2024/fns-tax-debt-analytics-2020-2022)** — проведен анализ налоговой задолженности в РФ по данным ФНС и API Электронного бюджета. Подготовлен отчет с визуализацией и автоматической генерацией HTML-файла.  
+  **Стек:** Python, Pandas, Requests, Matplotlib, автономный HTML-отчет.
+
+- **[tg-analyst-userbot](https://github.com/Nadezhda2024/tg-analyst-userbot/tree/main)** — создан асинхронный Telegram-помощник для суммаризации истории чатов с поддержкой локальной модели Ollama и Yandex AI Studio.
+
+#### Стажировки
+
+- **[Стажировка BI-аналитика в компании ASPEX](https://github.com/Nadezhda2024/-_Aspex)** — в течение 4 недель в марте 2026 года работала в кросс-функциональной команде с проектным менеджером, бизнес-аналитиком и BI-аналитиками. Провела этап Discovery, согласовала ключевые показатели и подготовила финальные прототипы дашбордов в Miro на этапе Delivery.
+
+#### Хакатоны и конкурсы
+
+- **[Конкурс Fastboard от Win Solutions](https://github.com/Nadezhda2024/participation-in-the-competition-Fastboard)** — занято 3-е призовое место в ноябре 2025 года. Выполнена аналитика данных и разработан дизайн дашборда.  
+  **Стек:** Fastboard, ClickHouse, Figma.
+
+- **[Хакатон Островка: О!дин запрос — travel-agent-analytics](https://github.com/Nadezhda2024/travel-agent-analytics)** — октябрь 2026 года. В команде с разработчиками Go и React спроектированы архитектура, техническое задание и API-контракты умного тревел-ассистента с управляемой логикой поверх языковой модели.  
+  **Стек:** VS Code, Draw.io.
+
+- **Хакатон Т-Банка «Инвест. Премаркет»** — ноябрь 2026 года.
+
+#### Волонтерские проекты (Pro Bono)
+
+- **[Пайплайн очистки и миграции словаря для приложения «Солнечный мир»](https://github.com/Nadezhda2024/dictionary-cleanup-pipeline)** — проведен аудит словарной базы, разработан ETL-пайплайн обработки 205 карточек, подготовлена JSON-схема словаря и технические задания для разработчиков. Для проверки и улучшения данных использована локальная и облачная генеративная аналитика.  
+  **Стек:** Python, Pandas, Jupyter Notebook, локальные и облачные языковые модели, Excel, Markdown.
 
 ### Обучение
 
@@ -67,7 +87,7 @@
 |--------------------|------|
 |Программирование на Python|[Сертификат](https://github.com/Nadezhda2024/Nadezhda2024/blob/main/stepik-certificate-67-7b14030.pdf)|
 |Стажировка BI-аналитика ASPEX| [Сертификат](https://github.com/Nadezhda2024/BI-analyst_internship_at_Aspex/blob/main/IMG_20260327_132650_283.jpg)|
-|Fastboard Российская BI-платформа|[Сертификат](https://github.com/Nadezhda2024/participation-in-the-competition-Fastboard/blob/main/%D0%9F%D0%B0%D0%BD%D1%8C%D0%BA%D0%BE%20%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0%20Fastbord_page-0001.jpg)|
+|Fastboard Российская BI-платформа|[Сертификат](https://github.com/Nadezhda2024/participation-in-the-competition-Fastboard/blob/main/%D0%9F%D0%B0%D0%BD%D1%8C%D0%BA%D0%BE%20%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0.pdf)|
 |Профессия BI-аналитик|[Сертификат](https://github.com/Nadezhda2024/Certificate-of-the-BI-analyst-profession/tree/main)|
 |Power BI|[Сертификат](https://github.com/Nadezhda2024/Certificate_Power_BI)|
 |Power BI Advanced|[Сертификат](https://github.com/Nadezhda2024/Certificate-Power-BI-Advanced)|
