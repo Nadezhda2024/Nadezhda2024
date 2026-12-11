@@ -51,8 +51,8 @@
 
 #### Пет-проекты и аналитические решения
 
-- **[new-bi-project](https://github.com/Nadezhda2024/new-bi-project)** — построено хранилище данных и аналитика юнит-экономики продавца Wildberries на PostgreSQL 18.4: слои staging, core и mart. Настроено автоматическое обновление данных на Python с поддержкой изменений истории данных и аналитическими расчетами.  
-  **Стек:** PostgreSQL 18.4, Python, SCD Type 2, JSONB, модульные CTE, оконные функции, GROUPING SETS.
+- **[new-bi-project](https://github.com/Nadezhda2024/new-bi-project)** —  построено сквозное хранилище данных (DWH) и система сквозной аналитики юнит-экономики, складских остатков и клиентского опыта селлера Wildberries на базе PostgreSQL 18.4 (слои staging, core и mart) с визуализацией на российской BI-платформе Fastboard. Настроен автоматический Python ETL-пайплайн для интеграции 5 контуров Wildberries API (статистика, контент, отзывы, вопросы, аналитика остатков), детализированных финансовых отчетов и Google Sheets с контролем дедупликации, версионированием истории закупочных цен (SCD Type 2) и пересборкой витрин. Реализована точная сверка P&L со сводкой маркетплейса, ABC-анализ прибыли и прогноз дефицита товаров.
+Стек: PostgreSQL 18.4, Python (pandas, psycopg2, requests), Fastboard, DBeaver, Git, SCD Type 2, JSONB, модульные CTE, оконные функции, GROUPING SETS.
 
 - **[Дашборд анализа продаж для маркетплейса Wildberries](https://github.com/Nadezhda2024/wb-finance-dashboard)** — разработан интерактивный дашборд для анализа продаж и финансовых показателей продавца Wildberries.  
   **Стек:** Power BI, DAX, PostgreSQL, WB API, Google Sheets API.
